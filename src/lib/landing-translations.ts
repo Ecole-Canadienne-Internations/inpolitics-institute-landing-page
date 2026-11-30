@@ -38,9 +38,9 @@ const phrases: Phrase[] = [
   ],
   ["Programmes Ouverts", "Open Programmes", "Programas Abiertos"],
   [
-    "Séminaires d'Immersion",
-    "Immersion Seminars",
-    "Seminarios de Inmersión",
+    "Séminaires d'Immersion (Gigean)",
+    "Immersion Seminars (Gigean)",
+    "Seminarios de Inmersión (Gigean)",
   ],
   [
     "Plaidoyer & Stratégies d'Influence",
@@ -97,9 +97,9 @@ const phrases: Phrase[] = [
     "Declaración oficial de Arnaud SIGHANO.",
   ],
   [
-    "Gigean & perspectives d'extension en Afrique.",
-    "Gigean and expansion plans in Africa.",
-    "Gigean y planes de expansión en África.",
+    "Gigean (Montpellier Métropole) & perspectives d'extension en Afrique.",
+    "Gigean (Montpellier Métropole) and expansion plans in Africa.",
+    "Gigean (Montpellier Métropole) y planes de expansión en África.",
   ],
   [
     "Plongez dans une immersion visuelle au cœur du site de l'Institut.",
@@ -202,9 +202,9 @@ const phrases: Phrase[] = [
     "Estudios reales de municipios asociados.",
   ],
   [
-    "Bootcamp de reconnexion économique en France.",
-    "Economic reconnection bootcamp in France.",
-    "Programa intensivo de reconexión económica en Francia.",
+    "Bootcamp de reconnexion économique à Gigean.",
+    "Economic reconnection bootcamp in Gigean.",
+    "Programa intensivo de reconexión económica en Gigean.",
   ],
   [
     "Matching profils Europe / besoins locaux Afrique.",
@@ -342,9 +342,9 @@ const phrases: Phrase[] = [
     "InPolitics Institute forma a la próxima generación de responsables públicos en las disciplinas esenciales de la República: diplomacia territorial, gobernanza digital, incidencia ética y desarrollo territorial.",
   ],
   [
-    "Notre approche fusionne la rigueur académique européenne, la spécificité du terrain et l'exigence éthique d'une République qui se construit, depuis notre site Europe en France jusqu'à nos pôles Afrique.",
-    "Our approach combines European academic rigour, practical insight and an unwavering ethical commitment, from our European site in France to our African centres.",
-    "Nuestro enfoque combina el rigor académico europeo, la experiencia práctica y el compromiso ético, desde nuestra sede europea en Francia hasta nuestros centros africanos.",
+    "Notre approche fusionne la rigueur académique européenne, la spécificité du terrain et l'exigence éthique d'une République qui se construit, depuis notre site Europe de Gigean (Montpellier Métropole) jusqu'à nos pôles Afrique.",
+    "Our approach combines European academic rigour, practical insight and an unwavering ethical commitment, from our European site in Gigean (Montpellier Métropole) to our African centres.",
+    "Nuestro enfoque combina el rigor académico europeo, la experiencia práctica y el compromiso ético, desde nuestra sede europea en Gigean (Montpellier Métropole) hasta nuestros centros africanos.",
   ],
   ["Notre Manifeste", "Our Manifesto", "Nuestro Manifiesto"],
   [
@@ -547,9 +547,9 @@ const phrases: Phrase[] = [
   ["Mentions légales", "Legal notice", "Aviso legal"],
   ["Tous droits réservés.", "All rights reserved.", "Todos los derechos reservados."],
   [
-    "L'Institut des Décideurs Publics, de la Diplomatie, de la Performance Territoriale et de la Gouvernance Digitale. Sites Europe en France & Afrique.",
-    "The Institute for Public Decision-Makers, Diplomacy, Territorial Performance and Digital Governance. European site in France and African sites.",
-    "El Instituto de Responsables Públicos, Diplomacia, Desarrollo Territorial y Gobernanza Digital. Sede europea en Francia y sedes africanas.",
+    "L'Institut des Décideurs Publics, de la Diplomatie, de la Performance Territoriale et de la Gouvernance Digitale. Sites Europe à Gigean (Montpellier Métropole) & Afrique.",
+    "The Institute for Public Decision-Makers, Diplomacy, Territorial Performance and Digital Governance. European site in Gigean (Montpellier Métropole) and African sites.",
+    "El Instituto de Responsables Públicos, Diplomacia, Desarrollo Territorial y Gobernanza Digital. Sede europea en Gigean (Montpellier Métropole) y sedes africanas.",
   ],
   [
     "InPolitics Institute est un cabinet d'études-conseils, de formation et de recherche. Les formations sont hybrides (en présentiel et en ligne) sous forme d'ateliers et séminaires. Les diplômes sont français certifiés Qualiopi Répertoire Spécifique (RS).",
@@ -557,9 +557,9 @@ const phrases: Phrase[] = [
     "InPolitics Institute es una organización de consultoría, formación e investigación. Sus cursos combinan talleres y seminarios presenciales y en línea. Las titulaciones son francesas, certificadas por Qualiopi Répertoire Spécifique (RS).",
   ],
   [
-    "Le site de l'Institut est établi en France. Ce choix d'implantation répond à une exigence de neutralité : ce site constitue un lieu neutre sur le plan géopolitique, propice à l'accueil de décideurs publics, de délégations et d'experts internationaux dans un cadre d'échange impartial, indépendant de toute affiliation partisane ou d'intérêt d'État.",
-    "The institute is based in France. This location supports neutrality: this location offers a geopolitically neutral setting for public decision-makers, delegations and international experts to exchange ideas independently of party or state interests.",
-    "La sede del instituto se encuentra en Francia. Este emplazamiento garantiza un entorno geopolíticamente neutral para el diálogo entre responsables públicos, delegaciones y expertos internacionales, libre de intereses partidistas o estatales.",
+    "Le site de l'Institut est établi à Gigean, au sein de Montpellier Métropole (France). Ce choix d'implantation répond à une exigence de neutralité : Gigean — Montpellier Métropole constitue un lieu neutre sur le plan géopolitique, propice à l'accueil de décideurs publics, de délégations et d'experts internationaux dans un cadre d'échange impartial, indépendant de toute affiliation partisane ou d'intérêt d'État.",
+    "The institute is based in Gigean, within Montpellier Métropole, France. This location supports neutrality: Gigean offers a geopolitically neutral setting for public decision-makers, delegations and international experts to exchange ideas independently of party or state interests.",
+    "La sede del instituto se encuentra en Gigean, en Montpellier Métropole, Francia. Este emplazamiento garantiza un entorno geopolíticamente neutral para el diálogo entre responsables públicos, delegaciones y expertos internacionales, libre de intereses partidistas o estatales.",
   ],
   [
     "L'Institut conduit ses travaux d'études, de recherche et de plaidoyer dans le respect des standards d'intégrité et de transparence applicables aux activités de conseil et de représentation d'intérêts.",
@@ -567,9 +567,9 @@ const phrases: Phrase[] = [
     "El instituto realiza sus estudios, investigaciones y actividades de incidencia conforme a las normas de integridad y transparencia aplicables a la consultoría y la representación de intereses.",
   ],
   [
-    "France",
-    "France",
-    "France",
+    "Gigean · Montpellier Métropole",
+    "Gigean · Montpellier Métropole",
+    "Gigean · Montpellier Métropole",
   ],
   ["Montpellier, France", "Montpellier, France", "Montpellier, Francia"],
   ["Vision & Mission", "Vision & Mission", "Visión y Misión"],
@@ -754,9 +754,9 @@ const phrases: Phrase[] = [
   ["DEMANDER UN DEVIS", "REQUEST A QUOTE", "SOLICITAR UN PRESUPUESTO"],
   ["Notifications alt+T", "Notifications alt+T", "Notificaciones alt+T"],
   [
-    "InPolitics Institute — Site Europe en France",
-    "InPolitics Institute — European Site in France",
-    "InPolitics Institute — Sede Europea en Francia",
+    "InPolitics Institute — Site Europe à Gigean",
+    "InPolitics Institute — European Site in Gigean",
+    "InPolitics Institute — Sede Europea en Gigean",
   ],
   // --- BEGIN page-content phrases (generated) ---
   ["Menu", "Menu", "Menú"],
@@ -809,9 +809,9 @@ const phrases: Phrase[] = [
     "3 — Diplomacia de Influencia y Redes. Tratamos el lobby ético y la incidencia honesta como motores legítimos del desarrollo. A través de una ingeniería rigurosa de conexión, vinculamos a responsables públicos, inversores privados y redes de prescriptores para orientar las decisiones estratégicas y captar financiación internacional. Es también el corazón del programa Diaspo Back-Home, que asegura el retorno de talentos y capitales de la diáspora europea a los proyectos del continente.",
   ],
   [
-    "5 jours intensifs sur le site Europe en France, combinant ateliers stratégiques, rencontres avec des acteurs économiques et institutionnels, retours d'expérience de pairs ayant déjà franchi le pas.",
-    "Five intensive days at our European site in France, combining strategy workshops, meetings with economic and institutional players, and first-hand accounts from peers who have already made the leap.",
-    "Cinco días intensivos en nuestra sede europea en France, combinando talleres de estrategia, encuentros con actores económicos e institucionales y testimonios de colegas que ya dieron el paso.",
+    "5 jours intensifs sur le site Europe de Gigean, combinant ateliers stratégiques, rencontres avec des acteurs économiques et institutionnels, retours d'expérience de pairs ayant déjà franchi le pas.",
+    "Five intensive days at our European site in Gigean, combining strategy workshops, meetings with economic and institutional players, and first-hand accounts from peers who have already made the leap.",
+    "Cinco días intensivos en nuestra sede europea de Gigean, combinando talleres de estrategia, encuentros con actores económicos e institucionales y testimonios de colegas que ya dieron el paso.",
   ],
   [
     "À l'ère des mutations géopolitiques majeures et de l'accélération numérique, la gestion des affaires publiques et le développement économique exigent des paradigmes entièrement renouvelés. Les territoires, qu'ils soient en Europe ou au cœur de l'Afrique francophone, font face à un défi historique : maîtriser les forces Techno-Politiques pour bâtir une performance territoriale concrète, souveraine et durable.",
@@ -867,9 +867,9 @@ const phrases: Phrase[] = [
   ],
   ["Admission", "Admission", "Admisión"],
   [
-    "Adresse : France",
-    "Address: France",
-    "Dirección: Francia",
+    "Adresse : Rue de l'Herme, 34770 GIGEAN — Montpellier Métropole, France",
+    "Address: Rue de l'Herme, 34770 GIGEAN — Montpellier Métropole, France",
+    "Dirección: Rue de l'Herme, 34770 GIGEAN — Montpellier Métropole, Francia",
   ],
   [
     "Algorithmes prédictifs pour l'aménagement urbain, la maintenance des infrastructures et l'anticipation des besoins sociaux. Une IA au service du bien commun.",
@@ -1159,9 +1159,9 @@ const phrases: Phrase[] = [
     "Gestión de crisis institucional (3 días).",
   ],
   [
-    "Conférences publiques — un rendez-vous mensuel en France.",
-    "Public lectures — a monthly appointment in France.",
-    "Conferencias públicas — una cita mensual en Francia.",
+    "Conférences publiques — un rendez-vous mensuel à Gigean.",
+    "Public lectures — a monthly appointment in Gigean.",
+    "Conferencias públicas — una cita mensual en Gigean.",
   ],
   [
     "Conseil aux hauts décideurs, mise aux normes internationales des stratégies de communication, défense d'intérêts et déploiement du « faire-savoir » auprès des instances décisionnelles.",
@@ -1234,9 +1234,9 @@ const phrases: Phrase[] = [
     "Despliegue supervisado (de 4 a 12 semanas según el alcance), formación de los agentes y soporte continuo. Metodología alineada con las recomendaciones de la ANSSI y la CNIL.",
   ],
   [
-    "Depuis notre site en France et nos pôles africains, nous accompagnons des États, des collectivités, des entreprises et des diasporas dans la conduite de leurs ambitions. Notre méthode est simple : haut niveau d'exigence académique, immersion terrain, et un réseau international d'experts au plus haut niveau.",
-    "From our site in France and our African hubs, we support states, local authorities, companies and diasporas in carrying out their ambitions. Our method is simple: high academic standards, field immersion, and an international network of top-level experts.",
-    "Desde nuestra sede en France y nuestros polos africanos, acompañamos a Estados, colectividades, empresas y diásporas en la conducción de sus ambiciones. Nuestro método es sencillo: alto nivel de exigencia académica, inmersión en el terreno y una red internacional de expertos de primer nivel.",
+    "Depuis notre site de Gigean (Montpellier Métropole) et nos pôles africains, nous accompagnons des États, des collectivités, des entreprises et des diasporas dans la conduite de leurs ambitions. Notre méthode est simple : haut niveau d'exigence académique, immersion terrain, et un réseau international d'experts au plus haut niveau.",
+    "From our site in Gigean (Montpellier Métropole) and our African hubs, we support states, local authorities, companies and diasporas in carrying out their ambitions. Our method is simple: high academic standards, field immersion, and an international network of top-level experts.",
+    "Desde nuestra sede de Gigean (Montpellier Métropole) y nuestros polos africanos, acompañamos a Estados, colectividades, empresas y diásporas en la conducción de sus ambiciones. Nuestro método es sencillo: alto nivel de exigencia académica, inmersión en el terreno y una red internacional de expertos de primer nivel.",
   ],
   [
     "Des Executive Masterclass et des programmes certifiants pour armer la nouvelle génération de leaders, cadres et décideurs.",
@@ -1689,9 +1689,9 @@ const phrases: Phrase[] = [
   ],
   ["Le Comment", "The How", "El Cómo"],
   [
-    "Le cursus alterne 80 % de distanciel sur notre plateforme propriétaire et 20 % de présentiel en France, ponctué de masterclasses confidentielles avec d'anciens ministres et hauts cadres européens.",
-    "The course alternates 80% distance learning on our proprietary platform and 20% in person in France, punctuated by confidential masterclasses with former ministers and senior European executives.",
-    "El cursus alterna un 80% de distancia en nuestra plataforma propia y un 20% presencial en Francia, con masterclasses confidenciales con antiguos ministros y altos cargos europeos.",
+    "Le cursus alterne 80 % de distanciel sur notre plateforme propriétaire et 20 % de présentiel à Gigean, ponctué de masterclasses confidentielles avec d'anciens ministres et hauts cadres européens.",
+    "The course alternates 80% distance learning on our proprietary platform and 20% in person in Gigean, punctuated by confidential masterclasses with former ministers and senior European executives.",
+    "El cursus alterna un 80% de distancia en nuestra plataforma propia y un 20% presencial en Gigean, con masterclasses confidenciales con antiguos ministros y altos cargos europeos.",
   ],
   [
     "Le déploiement combine action institutionnelle et signaux publics maîtrisés, avec un dispositif d'évaluation continue.",
@@ -1959,9 +1959,9 @@ const phrases: Phrase[] = [
     "Nuestra plataforma propia propone módulos de vídeo de 20 a 40 minutos, casos prácticos interactivos, clases virtuales semanales y tutoría individualizada. Accesible 24/7, en todos los dispositivos.",
   ],
   [
-    "Notre site historique est implanté en France, au cœur de la dynamique métropolitaine de Montpellier, à 25 minutes des institutions économiques de l'Hérault et du port de Sète. Ce positionnement stratégique permet à nos auditeurs de bénéficier d'un cadre républicain rigoureux tout en restant connectés à un tissu économique européen de premier plan.",
-    "Our historic site is in France, at the heart of the Montpellier metropolitan dynamic, 25 minutes from the economic institutions of the Hérault and the port of Sète. This strategic positioning lets our participants benefit from a rigorous republican environment while staying connected to a leading European economic fabric.",
-    "Nuestra sede histórica está en Francia, en el corazón de la dinámica metropolitana de Montpellier, a 25 minutos de las instituciones económicas del Hérault y del puerto de Sète. Este posicionamiento estratégico permite a nuestros asistentes beneficiarse de un entorno republicano riguroso y, a la vez, estar conectados con un tejido económico europeo de primer nivel.",
+    "Notre site historique est implanté à Gigean, au cœur de la dynamique métropolitaine de Montpellier, à 25 minutes des institutions économiques de l'Hérault et du port de Sète. Ce positionnement stratégique permet à nos auditeurs de bénéficier d'un cadre républicain rigoureux tout en restant connectés à un tissu économique européen de premier plan.",
+    "Our historic site is in Gigean, at the heart of the Montpellier metropolitan dynamic, 25 minutes from the economic institutions of the Hérault and the port of Sète. This strategic positioning lets our participants benefit from a rigorous republican environment while staying connected to a leading European economic fabric.",
+    "Nuestra sede histórica está en Gigean, en el corazón de la dinámica metropolitana de Montpellier, a 25 minutos de las instituciones económicas del Hérault y del puerto de Sète. Este posicionamiento estratégico permite a nuestros asistentes beneficiarse de un entorno republicano riguroso y, a la vez, estar conectados con un tejido económico europeo de primer nivel.",
   ],
   [
     "Notre suite SaaS regroupe des modules conçus pour les communes, intercommunalités et métropoles : recouvrement intelligent, gestion des actes administratifs, portail citoyen, tableau de bord exécutif.",
@@ -1969,9 +1969,9 @@ const phrases: Phrase[] = [
     "Nuestra suite SaaS reúne módulos concebidos para municipios, mancomunidades y metrópolis: recaudación inteligente, gestión de actos administrativos, portal ciudadano, cuadro de mando ejecutivo.",
   ],
   [
-    "Nous avons conçu cette institution non pas comme un simple institut de formation, mais comme une plateforme internationale de diplomatie territoriale, de lobbying d'intégrité, de recherche et de gouvernance digitale. À travers notre double ancrage stratégique — Europe en France et localisations en Afrique — nous opérons au point de convergence entre la haute décision politique et l'innovation technologique.",
-    "We designed this institution not as a mere training institute, but as an international platform for territorial diplomacy, integrity lobbying, research and digital governance. Through our dual strategic anchor — Europe in France and locations in Africa — we operate at the convergence of high political decision-making and technological innovation.",
-    "Diseñamos esta institución no como un simple instituto de formación, sino como una plataforma internacional de diplomacia territorial, lobby de integridad, investigación y gobernanza digital. A través de nuestro doble anclaje estratégico — Europa en Francia (Montpellier Métropole, Francia) y localizaciones en África — operamos en el punto de convergencia entre la alta decisión política y la innovación tecnológica.",
+    "Nous avons conçu cette institution non pas comme un simple institut de formation, mais comme une plateforme internationale de diplomatie territoriale, de lobbying d'intégrité, de recherche et de gouvernance digitale. À travers notre double ancrage stratégique — Europe à Gigean (Montpellier Métropole, France) et localisations en Afrique — nous opérons au point de convergence entre la haute décision politique et l'innovation technologique.",
+    "We designed this institution not as a mere training institute, but as an international platform for territorial diplomacy, integrity lobbying, research and digital governance. Through our dual strategic anchor — Europe in Gigean (Montpellier Métropole, France) and locations in Africa — we operate at the convergence of high political decision-making and technological innovation.",
+    "Diseñamos esta institución no como un simple instituto de formación, sino como una plataforma internacional de diplomacia territorial, lobby de integridad, investigación y gobernanza digital. A través de nuestro doble anclaje estratégico — Europa en Gigean (Montpellier Métropole, Francia) y localizaciones en África — operamos en el punto de convergencia entre la alta decisión política y la innovación tecnológica.",
   ],
   [
     "Nous concentrons nos efforts sur les cas d'usage à fort impact citoyen : anticipation des besoins en équipements publics, optimisation de la collecte des déchets, prévention des risques (inondations, sécheresse), maintenance prédictive du patrimoine.",
@@ -2255,9 +2255,9 @@ const phrases: Phrase[] = [
     "Selección por expediente y entrevista. Alojamiento organizado en el lugar o en una residencia socio en Montpellier. Honorarios comunicados en la entrevista de admisión.",
   ],
   [
-    "Séminaires d'Immersion en France",
-    "Immersion Seminars in France",
-    "Seminarios de Inmersión en Francia",
+    "Séminaires d'Immersion à Gigean",
+    "Immersion Seminars in Gigean",
+    "Seminarios de Inmersión en Gigean",
   ],
   [
     "Séminaires fermés — Club Exec et Alumni.",
@@ -2285,9 +2285,9 @@ const phrases: Phrase[] = [
     "Sesiones de puesta al nivel impartidas en alianza con instituciones africanas de referencia, para los cuadros y decisores públicos del continente.",
   ],
   [
-    "Site Europe — France",
-    "European site — France",
-    "Sede europea — France",
+    "Site Europe — Gigean, Montpellier Métropole",
+    "European site — Gigean, Montpellier Métropole",
+    "Sede europea — Gigean, Montpellier Métropole",
   ],
   ["Site web / Moteur de recherche", "Website / Search engine", "Sitio web / Motor de búsqueda"],
   [
@@ -2399,9 +2399,9 @@ const phrases: Phrase[] = [
   ["Trois leviers majeurs", "Three major levers", "Tres palancas principales"],
   ["Trois piliers majeurs", "Three major pillars", "Tres pilares principales"],
   [
-    "Un bootcamp d'immersion de 5 jours en France pour les talents de la diaspora qui veulent reconnecter leur trajectoire à leur territoire d'origine.",
-    "A five-day immersion bootcamp in France for diaspora talent who want to reconnect their trajectory with their home territory.",
-    "Un bootcamp de inmersión de 5 días en Francia para el talento de la diáspora que quiere reconectar su trayectoria con su territorio de origen.",
+    "Un bootcamp d'immersion de 5 jours à Gigean pour les talents de la diaspora qui veulent reconnecter leur trajectoire à leur territoire d'origine.",
+    "A five-day immersion bootcamp in Gigean for diaspora talent who want to reconnect their trajectory with their home territory.",
+    "Un bootcamp de inmersión de 5 días en Gigean para el talento de la diáspora que quiere reconectar su trayectoria con su territorio de origen.",
   ],
   [
     "Un ouvrage de référence sur la communication politique contemporaine, signé par la Direction de l'Institut.",
@@ -2414,9 +2414,9 @@ const phrases: Phrase[] = [
     "Un polo de investigación aplicada que produce análisis prospectivos sobre los desafíos electorales, la diplomacia de influencia y la gobernanza pública.",
   ],
   [
-    "Un site Europe en France et des perspectives d'extension en Afrique. Une seule exigence : former une élite publique et privée capable de transformer ses territoires.",
-    "A European site in France and plans for expansion in Africa. One single demand: to train a public and private elite capable of transforming its territories.",
-    "Una sede europea en Francia y perspectivas de extensión en África. Una sola exigencia: formar a una élite pública y privada capaz de transformar sus territorios.",
+    "Un site Europe à Gigean (Montpellier Métropole) et des perspectives d'extension en Afrique. Une seule exigence : former une élite publique et privée capable de transformer ses territoires.",
+    "A European site in Gigean (Montpellier Métropole) and plans for expansion in Africa. One single demand: to train a public and private elite capable of transforming its territories.",
+    "Una sede europea en Gigean (Montpellier Métropole) y perspectivas de extensión en África. Una sola exigencia: formar a una élite pública y privada capaz de transformar sus territorios.",
   ],
   [
     "Un standard inédit de transparence financière et de probité administrative, conçu pour distinguer les collectivités exemplaires.",
@@ -2442,9 +2442,9 @@ const phrases: Phrase[] = [
     "Una plataforma de conexión entre perfiles de la diáspora y necesidades identificadas en los territorios socios.",
   ],
   [
-    "Une plateforme e-learning sécurisée accessible 24/7, combinée à des regroupements présentiels en France. 80 % en ligne, 20 % en présentiel.",
-    "A secure e-learning platform accessible 24/7, combined with in-person gatherings in France. 80% online, 20% in person.",
-    "Una plataforma e-learning segura accesible 24/7, combinada con encuentros presenciales en Francia. 80% en línea, 20% presencial.",
+    "Une plateforme e-learning sécurisée accessible 24/7, combinée à des regroupements présentiels à Gigean. 80 % en ligne, 20 % en présentiel.",
+    "A secure e-learning platform accessible 24/7, combined with in-person gatherings in Gigean. 80% online, 20% in person.",
+    "Una plataforma e-learning segura accesible 24/7, combinada con encuentros presenciales en Gigean. 80% en línea, 20% presencial.",
   ],
   [
     "Une plateforme pensée pour les cadres en activité",

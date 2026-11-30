@@ -23,7 +23,7 @@ export const NAV: NavMenu[] = [
       {
         to: "/institut/site",
         label: "Nos sites",
-        desc: "Gigean & perspectives d'extension en Afrique.",
+        desc: "Gigean (Montpellier Métropole) & perspectives d'extension en Afrique.",
         banner: true,
       },
       {
@@ -63,7 +63,7 @@ export const NAV: NavMenu[] = [
       },
       {
         to: "/programmes/seminaires-gigean",
-        label: "Séminaires d'Immersion",
+        label: "Séminaires d'Immersion (Gigean)",
         desc: "Formations de 3 à 5 jours pour l'élite publique.",
         banner: true,
       },
@@ -180,7 +180,7 @@ export const NAV: NavMenu[] = [
       {
         to: "/diaspora/programme-landing",
         label: 'Programme "Landing"',
-        desc: "Bootcamp de reconnexion économique en France.",
+        desc: "Bootcamp de reconnexion économique à Gigean.",
         banner: true,
       },
       {

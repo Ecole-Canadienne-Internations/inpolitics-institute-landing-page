@@ -14,12 +14,12 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
     eyebrow: "L'Institut — Nos sites",
     title: "Nos sites",
     intro:
-      "Un site Europe en France et des perspectives d'extension en Afrique. Une seule exigence : former une élite publique et privée capable de transformer ses territoires.",
+      "Un site Europe à Gigean (Montpellier Métropole) et des perspectives d'extension en Afrique. Une seule exigence : former une élite publique et privée capable de transformer ses territoires.",
     sections: [
       {
-        h: "Site Europe — France",
+        h: "Site Europe — Gigean, Montpellier Métropole",
         p: [
-          "Notre site historique est implanté en France, au cœur de la dynamique métropolitaine de Montpellier, à 25 minutes des institutions économiques de l'Hérault et du port de Sète. Ce positionnement stratégique permet à nos auditeurs de bénéficier d'un cadre républicain rigoureux tout en restant connectés à un tissu économique européen de premier plan.",
+          "Notre site historique est implanté à Gigean, au cœur de la dynamique métropolitaine de Montpellier, à 25 minutes des institutions économiques de l'Hérault et du port de Sète. Ce positionnement stratégique permet à nos auditeurs de bénéficier d'un cadre républicain rigoureux tout en restant connectés à un tissu économique européen de premier plan.",
           "Le site Europe accueille les Séminaires d'Immersion, les Cursus Hybrides et les conférences de haut niveau du Lab. Il est conçu comme un véritable lieu de travail pour décideurs : amphithéâtre, salles de simulation, espace de coworking exécutif et résidence d'études.",
         ],
         list: [
@@ -139,7 +139,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
   /* ---------------- PROGRAMMES ---------------- */
   "programmes/seminaires-gigean": {
     eyebrow: "Programmes — Séminaires d'Immersion",
-    title: "Séminaires d'Immersion en France",
+    title: "Séminaires d'Immersion à Gigean",
     intro:
       "Des formats courts et intensifs de 3 à 5 jours, pensés pour l'élite publique et privée. Présentiel à 100 % sur le site Europe.",
     sections: [
@@ -184,7 +184,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
       {
         h: "Architecture du parcours",
         p: [
-          "Le cursus alterne 80 % de distanciel sur notre plateforme propriétaire et 20 % de présentiel en France, ponctué de masterclasses confidentielles avec d'anciens ministres et hauts cadres européens.",
+          "Le cursus alterne 80 % de distanciel sur notre plateforme propriétaire et 20 % de présentiel à Gigean, ponctué de masterclasses confidentielles avec d'anciens ministres et hauts cadres européens.",
         ],
         list: [
           "Module 1 — Cartographie d'influence et théorie des parties prenantes.",
@@ -233,7 +233,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
     eyebrow: "Programmes — Cursus Hybrides",
     title: "Cursus Hybrides & E-learning",
     intro:
-      "Une plateforme e-learning sécurisée accessible 24/7, combinée à des regroupements présentiels en France. 80 % en ligne, 20 % en présentiel.",
+      "Une plateforme e-learning sécurisée accessible 24/7, combinée à des regroupements présentiels à Gigean. 80 % en ligne, 20 % en présentiel.",
     sections: [
       {
         h: "Une plateforme pensée pour les cadres en activité",
@@ -494,7 +494,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
     eyebrow: "Espace Diaspora — Landing",
     title: 'Programme "Landing"',
     intro:
-      "Un bootcamp d'immersion de 5 jours en France pour les talents de la diaspora qui veulent reconnecter leur trajectoire à leur territoire d'origine.",
+      "Un bootcamp d'immersion de 5 jours à Gigean pour les talents de la diaspora qui veulent reconnecter leur trajectoire à leur territoire d'origine.",
     sections: [
       {
         h: "À qui s'adresse le programme",
@@ -505,7 +505,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
       {
         h: "Architecture du bootcamp",
         p: [
-          "5 jours intensifs sur le site Europe en France, combinant ateliers stratégiques, rencontres avec des acteurs économiques et institutionnels, retours d'expérience de pairs ayant déjà franchi le pas.",
+          "5 jours intensifs sur le site Europe de Gigean, combinant ateliers stratégiques, rencontres avec des acteurs économiques et institutionnels, retours d'expérience de pairs ayant déjà franchi le pas.",
         ],
         list: [
           "Diagnostic personnel — projet, ressources, contraintes.",
@@ -661,7 +661,7 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
           "L'Institut anime tout au long de l'année une programmation à trois niveaux : conférences publiques (ouvertes sur inscription), séminaires fermés (sur invitation) et colloques annuels (un grand rendez-vous par axe stratégique).",
         ],
         list: [
-          "Conférences publiques — un rendez-vous mensuel en France.",
+          "Conférences publiques — un rendez-vous mensuel à Gigean.",
           "Séminaires fermés — Club Exec et Alumni.",
           "Colloque annuel Diplomatie Territoriale.",
           "Colloque annuel Gouvernance Digitale.",

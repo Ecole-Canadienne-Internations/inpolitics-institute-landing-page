@@ -16,7 +16,7 @@ export const Route = createFileRoute("/institut/galerie-image")({
       {
         name: "description",
         content:
-          "Immersion visuelle et 3D au cœur du site de l'Institut. Découvrez nos espaces de formation en France.",
+          "Immersion visuelle et 3D au cœur du site de l'Institut. Découvrez nos espaces de formation à Gigean.",
       },
       { property: "og:title", content: "Galerie & Image — InPolitics Institute" },
       {
@@ -74,7 +74,7 @@ function GalerieImage() {
                 Informations Visiteurs & Formations
               </p>
               <p className="mt-3 text-base md:text-lg text-muted-foreground leading-relaxed">
-                Le siège social et le futur campus sont actuellement en phase de
+                Le siège social et le futur campus de Gigean sont actuellement en phase de
                 développement et d'aménagement. Pendant la durée des travaux, nos bureaux
                 administratifs et nos sessions de formation exécutive se tiennent dans nos espaces
                 partenaires à Montpellier et Séville, ou en format itinérant.

@@ -49,8 +49,9 @@ function MentionsLegales() {
               séminaires. Les diplômes sont français certifiés Qualiopi Répertoire Spécifique (RS).
             </p>
             <p>
-              Le site de l'Institut est établi en France.
-              Ce choix d'implantation répond à une exigence de neutralité : ce site constitue un lieu neutre sur le plan géopolitique, propice à l'accueil de
+              Le site de l'Institut est établi à Gigean, au sein de Montpellier Métropole (France).
+              Ce choix d'implantation répond à une exigence de neutralité : Gigean — Montpellier
+              Métropole constitue un lieu neutre sur le plan géopolitique, propice à l'accueil de
               décideurs publics, de délégations et d'experts internationaux dans un cadre d'échange
               impartial, indépendant de toute affiliation partisane ou d'intérêt d'État.
             </p>
@@ -60,7 +61,7 @@ function MentionsLegales() {
               de représentation d'intérêts.
             </p>
             <p>
-              Le siège social et le futur campus sont actuellement en phase de
+              Le siège social et le futur campus de Gigean sont actuellement en phase de
               développement et d'aménagement. Pendant la durée des travaux, nos bureaux
               administratifs et nos sessions de formation exécutive se tiennent dans nos espaces
               partenaires à Montpellier et Séville, ou en format itinérant.
