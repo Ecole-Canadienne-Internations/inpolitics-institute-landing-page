@@ -70,7 +70,6 @@ function MentionsLegales() {
 
           <div className="mt-12 pt-8 border-t border-border space-y-2 text-sm text-muted-foreground">
             <p className="font-semibold text-foreground">InPolitics Institute — Siège & Futur Campus</p>
-            <p>Rue de l'Herme, 34770 Gigean — Montpellier Métropole (France)</p>
             <p>(Permis de construire accordé 1ha — Ouverture du Campus horizon 2028)</p>
             <p>
               <Link to="/institut/galerie-image" className="text-crimson font-semibold hover:underline">

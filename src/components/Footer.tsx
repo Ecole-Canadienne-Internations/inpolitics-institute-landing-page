@@ -16,14 +16,13 @@ export function Footer() {
           </Link>
           <p className="mt-6 text-sm leading-relaxed max-w-sm">
             L'Institut des Décideurs Publics, de la Diplomatie, de la Performance Territoriale et de
-            la Gouvernance Digitale. Sites Europe à Gigean (Montpellier Métropole) & Afrique.
+            la Gouvernance Digitale.
           </p>
           <div className="mt-7 space-y-3 text-sm">
             <div className="flex items-start gap-3">
               <MapPin className="size-4 mt-0.5 text-crimson" />
               <span>
-                Siège & Futur Campus — Rue de l'Herme, 34770 Gigean — Montpellier Métropole
-                (France)
+                Siège & Futur Campus
                 <span className="block mt-1 text-xs opacity-80">
                   (Permis de construire accordé 1ha — Ouverture du Campus horizon 2028)
                 </span>

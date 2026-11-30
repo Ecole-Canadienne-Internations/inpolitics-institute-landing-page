@@ -23,7 +23,6 @@ export const SUBPAGE_CONTENT: Record<string, PageContent> = {
           "Le site Europe accueille les Séminaires d'Immersion, les Cursus Hybrides et les conférences de haut niveau du Lab. Il est conçu comme un véritable lieu de travail pour décideurs : amphithéâtre, salles de simulation, espace de coworking exécutif et résidence d'études.",
         ],
         list: [
-          "Adresse : Rue de l'Herme, 34770 GIGEAN — Montpellier Métropole, France",
           "Accès : TGV Montpellier-Sud-de-France (20 min), aéroport Montpellier-Méditerranée (25 min)",
           "Capacité : 80 auditeurs en présentiel + 250 en hybride",
         ],

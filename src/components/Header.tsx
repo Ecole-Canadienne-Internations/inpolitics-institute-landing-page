@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Menu, X, ChevronDown, Mail, Phone, MapPin } from "lucide-react";
+import { Menu, X, ChevronDown, Mail, Phone } from "lucide-react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import logo from "@/assets/inpolitics-insititute-new-logo.png";
 import { NAV } from "@/lib/nav";
@@ -50,10 +50,6 @@ export function Header() {
               <Phone className="size-3.5" /> +33 7 46 44 04 27
             </a>
             <span className="opacity-60">|</span>
-            <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-              <MapPin className="size-3.5 shrink-0" /> Gigean · Montpellier Métropole
-            </span>
-            <span className="opacity-60">|</span>
             <span className="whitespace-nowrap">
               L'Institut des Décideurs Publics, de la Diplomatie, de la Performance Territoriale et
               de la Gouvernance Digitale.
@@ -64,8 +60,6 @@ export function Header() {
             <a href="tel:+33746440427" className="hover:opacity-90">
               +33 7 46 44 04 27
             </a>
-            <span className="opacity-60">|</span>
-            <span>Gigean · Montpellier Métropole</span>
           </div>
         </div>
       </div>
