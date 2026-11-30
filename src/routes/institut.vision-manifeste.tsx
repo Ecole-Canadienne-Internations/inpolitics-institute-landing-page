@@ -80,7 +80,7 @@ function Manifeste() {
               privés qui veulent transformer leurs territoires.
             </p>
             <p>
-              Depuis notre site de Gigean (Montpellier Métropole) et nos pôles africains, nous
+              Depuis notre site en France et nos pôles africains, nous
               accompagnons des États, des collectivités, des entreprises et des diasporas dans la
               conduite de leurs ambitions. Notre méthode est simple : haut niveau d'exigence
               académique, immersion terrain, et un réseau international d'experts au plus haut

@@ -9,12 +9,12 @@ export const Route = createFileRoute("/programmes/cursus-hybrides")({
       { title: "Cursus Hybrides & E-learning — InPolitics Institute" },
       {
         name: "description",
-        content: "Plateforme e-learning 24/7 — 80 % en ligne, 20 % en présentiel à Gigean.",
+        content: "Plateforme e-learning 24/7 — 80 % en ligne, 20 % en présentiel en France.",
       },
       { property: "og:title", content: "Cursus Hybrides & E-learning — InPolitics Institute" },
       {
         property: "og:description",
-        content: "Plateforme e-learning 24/7 — 80 % en ligne, 20 % en présentiel à Gigean.",
+        content: "Plateforme e-learning 24/7 — 80 % en ligne, 20 % en présentiel en France.",
       },
       { property: "og:url", content: "https://inpoliticsinstitute.com/programmes/cursus-hybrides" },
       { property: "og:type", content: "article" },

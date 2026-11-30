@@ -42,11 +42,11 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { name: "google-site-verification", content: "Ph4KWMKdgySfCMkTFEgzM8ZsjQ3bDnozmqF6kt2NFfw" },
-      { title: "InPolitics Institute — Site Europe à Gigean" },
+      { title: "InPolitics Institute — Site Europe en France" },
       {
         name: "description",
         content:
-          "Sites Europe (Gigean, Montpellier Métropole) et Afrique. Formation d'élite, diplomatie territoriale, lobbying d'intégrité, gouvernance digitale au service du développement économique.",
+          "Sites Europe et Afrique. Formation d'élite, diplomatie territoriale, lobbying d'intégrité, gouvernance digitale au service du développement économique.",
       },
       { property: "og:title", content: "InPolitics Institute" },
       {
@@ -351,8 +351,7 @@ function About() {
           </p>
           <p>
             Notre approche fusionne la rigueur académique européenne, la spécificité du terrain et
-            l'exigence éthique d'une République qui se construit, depuis notre site Europe de Gigean
-            (Montpellier Métropole) jusqu'à nos pôles Afrique.
+            l'exigence éthique d'une République qui se construit, depuis notre site Europe en France jusqu'à nos pôles Afrique.
           </p>
         </div>
       </div>
