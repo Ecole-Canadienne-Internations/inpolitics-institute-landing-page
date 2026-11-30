@@ -43,7 +43,7 @@ import { Route as PilierSlugRouteImport } from "./routes/pilier.$slug"
 import { Route as ProgrammesCursusHybridesRouteImport } from "./routes/programmes.cursus-hybrides"
 import { Route as ProgrammesFormationsAfriqueRouteImport } from "./routes/programmes.formations-afrique"
 import { Route as ProgrammesPlaidoyerInfluenceRouteImport } from "./routes/programmes.plaidoyer-influence"
-import { Route as ProgrammesSeminairesGigeanRouteImport } from "./routes/programmes.seminaires-gigean"
+import { Route as ProgrammesSeminairesImmersionRouteImport } from "./routes/programmes.seminaires-immersion"
 import { Route as ProgrammesVisitesTechniquesRouteImport } from "./routes/programmes.visites-techniques"
 import { Route as SchoolsOfPoliticsApplyRouteImport } from "./routes/schools-of-politics.apply"
 import { Route as SchoolsOfPoliticsVisionMissionRouteImport } from "./routes/schools-of-politics.vision-mission"
@@ -232,10 +232,10 @@ const ProgrammesPlaidoyerInfluenceRoute =
     path: "/programmes/plaidoyer-influence",
     getParentRoute: () => rootRouteImport,
   } as any)
-const ProgrammesSeminairesGigeanRoute =
-  ProgrammesSeminairesGigeanRouteImport.update({
-    id: "/programmes/seminaires-gigean",
-    path: "/programmes/seminaires-gigean",
+const ProgrammesSeminairesImmersionRoute =
+  ProgrammesSeminairesImmersionRouteImport.update({
+    id: "/programmes/seminaires-immersion",
+    path: "/programmes/seminaires-immersion",
     getParentRoute: () => rootRouteImport,
   } as any)
 const ProgrammesVisitesTechniquesRoute =
@@ -291,7 +291,7 @@ export interface FileRoutesByFullPath {
   "/programmes/cursus-hybrides": typeof ProgrammesCursusHybridesRoute
   "/programmes/formations-afrique": typeof ProgrammesFormationsAfriqueRoute
   "/programmes/plaidoyer-influence": typeof ProgrammesPlaidoyerInfluenceRoute
-  "/programmes/seminaires-gigean": typeof ProgrammesSeminairesGigeanRoute
+  "/programmes/seminaires-immersion": typeof ProgrammesSeminairesImmersionRoute
   "/programmes/visites-techniques": typeof ProgrammesVisitesTechniquesRoute
   "/schools-of-politics/apply": typeof SchoolsOfPoliticsApplyRoute
   "/schools-of-politics/vision-mission": typeof SchoolsOfPoliticsVisionMissionRoute
@@ -331,7 +331,7 @@ export interface FileRoutesByTo {
   "/programmes/cursus-hybrides": typeof ProgrammesCursusHybridesRoute
   "/programmes/formations-afrique": typeof ProgrammesFormationsAfriqueRoute
   "/programmes/plaidoyer-influence": typeof ProgrammesPlaidoyerInfluenceRoute
-  "/programmes/seminaires-gigean": typeof ProgrammesSeminairesGigeanRoute
+  "/programmes/seminaires-immersion": typeof ProgrammesSeminairesImmersionRoute
   "/programmes/visites-techniques": typeof ProgrammesVisitesTechniquesRoute
   "/schools-of-politics/apply": typeof SchoolsOfPoliticsApplyRoute
   "/schools-of-politics/vision-mission": typeof SchoolsOfPoliticsVisionMissionRoute
@@ -372,7 +372,7 @@ export interface FileRoutesById {
   "/programmes/cursus-hybrides": typeof ProgrammesCursusHybridesRoute
   "/programmes/formations-afrique": typeof ProgrammesFormationsAfriqueRoute
   "/programmes/plaidoyer-influence": typeof ProgrammesPlaidoyerInfluenceRoute
-  "/programmes/seminaires-gigean": typeof ProgrammesSeminairesGigeanRoute
+  "/programmes/seminaires-immersion": typeof ProgrammesSeminairesImmersionRoute
   "/programmes/visites-techniques": typeof ProgrammesVisitesTechniquesRoute
   "/schools-of-politics/apply": typeof SchoolsOfPoliticsApplyRoute
   "/schools-of-politics/vision-mission": typeof SchoolsOfPoliticsVisionMissionRoute
@@ -414,7 +414,7 @@ export interface FileRouteTypes {
     | "/programmes/cursus-hybrides"
     | "/programmes/formations-afrique"
     | "/programmes/plaidoyer-influence"
-    | "/programmes/seminaires-gigean"
+    | "/programmes/seminaires-immersion"
     | "/programmes/visites-techniques"
     | "/schools-of-politics/apply"
     | "/schools-of-politics/vision-mission"
@@ -454,7 +454,7 @@ export interface FileRouteTypes {
     | "/programmes/cursus-hybrides"
     | "/programmes/formations-afrique"
     | "/programmes/plaidoyer-influence"
-    | "/programmes/seminaires-gigean"
+    | "/programmes/seminaires-immersion"
     | "/programmes/visites-techniques"
     | "/schools-of-politics/apply"
     | "/schools-of-politics/vision-mission"
@@ -494,7 +494,7 @@ export interface FileRouteTypes {
     | "/programmes/cursus-hybrides"
     | "/programmes/formations-afrique"
     | "/programmes/plaidoyer-influence"
-    | "/programmes/seminaires-gigean"
+    | "/programmes/seminaires-immersion"
     | "/programmes/visites-techniques"
     | "/schools-of-politics/apply"
     | "/schools-of-politics/vision-mission"
@@ -535,7 +535,7 @@ export interface RootRouteChildren {
   ProgrammesCursusHybridesRoute: typeof ProgrammesCursusHybridesRoute
   ProgrammesFormationsAfriqueRoute: typeof ProgrammesFormationsAfriqueRoute
   ProgrammesPlaidoyerInfluenceRoute: typeof ProgrammesPlaidoyerInfluenceRoute
-  ProgrammesSeminairesGigeanRoute: typeof ProgrammesSeminairesGigeanRoute
+  ProgrammesSeminairesImmersionRoute: typeof ProgrammesSeminairesImmersionRoute
   ProgrammesVisitesTechniquesRoute: typeof ProgrammesVisitesTechniquesRoute
   SchoolsOfPoliticsApplyRoute: typeof SchoolsOfPoliticsApplyRoute
   SchoolsOfPoliticsVisionMissionRoute: typeof SchoolsOfPoliticsVisionMissionRoute
@@ -781,11 +781,11 @@ declare module "@tanstack/react-router" {
       preLoaderRoute: typeof ProgrammesPlaidoyerInfluenceRouteImport
       parentRoute: typeof rootRouteImport
     }
-    "/programmes/seminaires-gigean": {
-      id: "/programmes/seminaires-gigean"
-      path: "/programmes/seminaires-gigean"
-      fullPath: "/programmes/seminaires-gigean"
-      preLoaderRoute: typeof ProgrammesSeminairesGigeanRouteImport
+    "/programmes/seminaires-immersion": {
+      id: "/programmes/seminaires-immersion"
+      path: "/programmes/seminaires-immersion"
+      fullPath: "/programmes/seminaires-immersion"
+      preLoaderRoute: typeof ProgrammesSeminairesImmersionRouteImport
       parentRoute: typeof rootRouteImport
     }
     "/programmes/visites-techniques": {
@@ -848,7 +848,7 @@ const rootRouteChildren: RootRouteChildren = {
   ProgrammesCursusHybridesRoute: ProgrammesCursusHybridesRoute,
   ProgrammesFormationsAfriqueRoute: ProgrammesFormationsAfriqueRoute,
   ProgrammesPlaidoyerInfluenceRoute: ProgrammesPlaidoyerInfluenceRoute,
-  ProgrammesSeminairesGigeanRoute: ProgrammesSeminairesGigeanRoute,
+  ProgrammesSeminairesImmersionRoute: ProgrammesSeminairesImmersionRoute,
   ProgrammesVisitesTechniquesRoute: ProgrammesVisitesTechniquesRoute,
   SchoolsOfPoliticsApplyRoute: SchoolsOfPoliticsApplyRoute,
   SchoolsOfPoliticsVisionMissionRoute: SchoolsOfPoliticsVisionMissionRoute,

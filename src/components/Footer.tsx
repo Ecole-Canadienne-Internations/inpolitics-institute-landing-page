@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { MapPin, Mail, Phone, Home, Facebook } from "lucide-react";
+import { Mail, Phone, Home, Facebook } from "lucide-react";
 import logo from "@/assets/inpolitics-insititute-new-logo.png";
 
 export function Footer() {
@@ -19,21 +19,6 @@ export function Footer() {
             la Gouvernance Digitale.
           </p>
           <div className="mt-7 space-y-3 text-sm">
-            <div className="flex items-start gap-3">
-              <MapPin className="size-4 mt-0.5 text-crimson" />
-              <span>
-                Siège & Futur Campus
-                <span className="block mt-1 text-xs opacity-80">
-                  (Permis de construire accordé 1ha — Ouverture du Campus horizon 2028)
-                </span>
-                <Link
-                  to="/institut/galerie-image"
-                  className="mt-1 inline-block text-crimson font-semibold hover:underline"
-                >
-                  Voir Maquette
-                </Link>
-              </span>
-            </div>
             <div className="flex items-start gap-3">
               <Phone className="size-4 mt-0.5 text-crimson" />
               <a href="tel:+33746440427" className="hover:text-white transition">
@@ -80,9 +65,7 @@ export function Footer() {
               séminaires. Les diplômes sont français certifiés Qualiopi Répertoire Spécifique (RS).
             </p>
             <p>
-              Le site de l'Institut est établi à Gigean, au sein de Montpellier Métropole (France).
-              Ce choix d'implantation répond à une exigence de neutralité : Gigean — Montpellier
-              Métropole constitue un lieu neutre sur le plan géopolitique, propice à l'accueil de
+              L'Institut répond à une exigence de neutralité : un cadre propice à l'accueil de
               décideurs publics, de délégations et d'experts internationaux dans un cadre d'échange
               impartial, indépendant de toute affiliation partisane ou d'intérêt d'État.
             </p>
