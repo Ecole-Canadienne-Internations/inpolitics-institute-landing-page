@@ -24,6 +24,7 @@ export type Database = {
           message: string
           organisation: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -63,6 +64,7 @@ export type Database = {
           reference: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           country: string
           created_at?: string
@@ -108,6 +110,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
