@@ -754,9 +754,9 @@ const phrases: Phrase[] = [
   ["DEMANDER UN DEVIS", "REQUEST A QUOTE", "SOLICITAR UN PRESUPUESTO"],
   ["Notifications alt+T", "Notifications alt+T", "Notificaciones alt+T"],
   [
-    "InPolitics Institute — Site Europe à Gigean",
-    "InPolitics Institute — European Site in Gigean",
-    "InPolitics Institute — Sede Europea en Gigean",
+    "InPolitics Institute — Sites Europe & Afrique",
+    "InPolitics Institute — European & African Sites",
+    "InPolitics Institute — Sedes de Europa y África",
   ],
   // --- BEGIN page-content phrases (generated) ---
   ["Menu", "Menu", "Menú"],
