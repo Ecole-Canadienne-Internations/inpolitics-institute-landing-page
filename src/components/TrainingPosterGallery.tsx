@@ -8,6 +8,10 @@ import protocole from "@/assets/formation-protocole-cooperation.jpeg.asset.json"
 import gouvernance from "@/assets/formation-gouvernance-data.jpeg.asset.json";
 import audit from "@/assets/formation-finances-audit.jpeg.asset.json";
 import marches from "@/assets/formation-marches-contrats.jpeg.asset.json";
+import integrite from "@/assets/formation-integrite-govtech.jpeg.asset.json";
+import changement from "@/assets/formation-changement-institutionnel.jpeg.asset.json";
+import recettes from "@/assets/formation-recettes-fiscales.jpeg.asset.json";
+import municipalites from "@/assets/formation-municipalites-digitales.jpeg.asset.json";
 
 // Keep the supplied poster order; practical programme details come from the shared catalogue.
 const posters = [
@@ -18,6 +22,10 @@ const posters = [
   { image: gouvernance, slug: "gouvernance", title: "Gouvernance publique et pilotage par la data" },
   { image: audit, slug: "audit-finances-locales", title: "Finances publiques locales & audit algorithmique" },
   { image: marches, slug: "marches-publics", title: "Marchés publics et contrats locaux" },
+  { image: integrite, slug: "integrite-govtech", title: "Intégrité publique, GovTech anti-corruption et transparence des données locales" },
+  { image: changement, slug: "changement-institutionnel", title: "Pilotage du changement institutionnel et agilité publique locale" },
+  { image: recettes, slug: "recettes-fiscales", title: "Sécurisation numérique des recettes fiscales locales" },
+  { image: municipalites, slug: "municipalites-digitales", title: "Gouvernance digitale des municipalités" },
 ];
 
 export function TrainingPosterGallery() {
