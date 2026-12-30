@@ -10,3 +10,4 @@
 - [ ] Terminer le traitement des résultats de sécurité : statut des candidatures à l’insertion, mot de passe administrateur exposé et protection contre les mots de passe divulgués (suivi distinct de la correction de l’aperçu).
 - [x] Vérifier les formations et leur présélection dans le site.
 - [x] Corriger les erreurs de compatibilité des pages racine et piliers, puis vérifier l’aperçu.
+- [x] Ajouter les sept affiches de formation sous les piliers, puis vérifier leur affichage et leurs liens sur ordinateur et mobile.

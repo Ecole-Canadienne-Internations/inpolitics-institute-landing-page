@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Header } from "@/components/Header";
+import { TrainingPosterGallery } from "@/components/TrainingPosterGallery";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import aurelieSerel from "@/assets/aurelie-serel.png";
 import hero1 from "@/assets/hero-1.png";
@@ -75,6 +76,7 @@ function Landing() {
         <About />
         <ManifesteSection />
         <Pillars />
+        <TrainingPosterGallery />
         <SimulCrise />
         <Proof />
         <Admission />

@@ -9,6 +9,16 @@ import { trainingPhrases } from "./training-phrases";
 type Phrase = [string, string, string] | [string, string, string, string];
 const phrases: Phrase[] = [
   ...trainingPhrases,
+  ["Formations exécutives", "Executive training", "Formación ejecutiva"],
+  ["Formation exécutive", "Executive training", "Formación ejecutiva"],
+  ["Nos formations en images", "Explore our training programmes", "Explore nuestros programas de formación"],
+  ["Découvrez les parcours InPolitics Institute pour renforcer votre maîtrise de la décision stratégique, de la diplomatie et de la gouvernance digitale.", "Discover InPolitics Institute programmes to strengthen your expertise in strategic decision-making, diplomacy and digital governance.", "Descubra los programas de InPolitics Institute para reforzar su dominio de la decisión estratégica, la diplomacia y la gobernanza digital."],
+  ["Diplomatie territoriale & numérique", "Territorial & digital diplomacy", "Diplomacia territorial y digital"],
+  ["Protocole, diplomatie locale et coopération", "Protocol, local diplomacy and cooperation", "Protocolo, diplomacia local y cooperación"],
+  ["Gouvernance publique et pilotage par la data", "Public governance and data-driven management", "Gobernanza pública y gestión basada en datos"],
+  ["Finances publiques locales & audit algorithmique", "Local public finance & algorithmic auditing", "Finanzas públicas locales y auditoría algorítmica"],
+  ["Marchés publics et contrats locaux", "Public procurement and local contracts", "Contratación pública y contratos locales"],
+  ["Déposer ma candidature", "Submit my application", "Presentar mi candidatura"],
   ["Accueil", "Home", "Inicio"],
   ["Contact", "Contact", "Contacto"],
   ["L'Institut", "The Institute", "El Instituto"],
