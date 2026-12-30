@@ -1,17 +1,17 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { permanentProgrammes } from "@/lib/training-catalogue";
-import diplomatie from "@/assets/formation-diplomatie-numerique.jpeg.asset.json";
-import leadership from "@/assets/formation-leadership-data.jpeg.asset.json";
-import finances from "@/assets/formation-gestion-budgetaire.jpeg.asset.json";
-import protocole from "@/assets/formation-protocole-cooperation.jpeg.asset.json";
-import gouvernance from "@/assets/formation-gouvernance-data.jpeg.asset.json";
-import audit from "@/assets/formation-finances-audit.jpeg.asset.json";
-import marches from "@/assets/formation-marches-contrats.jpeg.asset.json";
-import integrite from "@/assets/formation-integrite-govtech.jpeg.asset.json";
-import changement from "@/assets/formation-changement-institutionnel.jpeg.asset.json";
-import recettes from "@/assets/formation-recettes-fiscales.jpeg.asset.json";
-import municipalites from "@/assets/formation-municipalites-digitales.jpeg.asset.json";
+import diplomatie from "@/assets/formation-diplomatie-numerique.jpeg";
+import leadership from "@/assets/formation-leadership-data.jpeg";
+import finances from "@/assets/formation-gestion-budgetaire.jpeg";
+import protocole from "@/assets/formation-protocole-cooperation.jpeg";
+import gouvernance from "@/assets/formation-gouvernance-data.jpeg";
+import audit from "@/assets/formation-finances-audit.jpeg";
+import marches from "@/assets/formation-marches-contrats.jpeg";
+import integrite from "@/assets/formation-integrite-govtech.jpeg";
+import changement from "@/assets/formation-changement-institutionnel.jpeg";
+import recettes from "@/assets/formation-recettes-fiscales.jpeg";
+import municipalites from "@/assets/formation-municipalites-digitales.jpeg";
 
 // Keep the supplied poster order; practical programme details come from the shared catalogue.
 const posters = [
@@ -50,7 +50,7 @@ export function TrainingPosterGallery() {
             return (
               <article key={poster.slug} className="pillar-card flex flex-col overflow-hidden rounded-3xl border border-border bg-background">
                 <div className="aspect-square border-b border-border bg-background">
-                  <img src={poster.image.url} alt={poster.title} width={1080} height={1080} loading="lazy" className="h-full w-full object-contain" />
+                  <img src={poster.image} alt={poster.title} width={1080} height={1080} loading="lazy" className="h-full w-full object-contain" />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <div className="mb-4 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-crimson">
